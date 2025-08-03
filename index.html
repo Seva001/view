@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lose Weight in 30 Days</title>
+
+<!-- Facebook Pixel Code -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', 'YOUR_PIXEL_ID_HERE'); 
+  fbq('track', 'PageView');
+</script>
+<noscript>
+  <img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID_HERE&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Facebook Pixel Code -->
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<style>
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #F4F4F9;
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  line-height: 1.7;
+}
+@keyframes gradientBG {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+.header {
+  background: rgba(3, 18, 14, 0.95);
+  color: #fff;
+  font-size: 20px;
+  padding: 12px;
+  font-weight: bold;
+  text-align: center;
+  position: ;
+  top: 0;
+  z-index: 1000;
+}
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+h3 {
+  color: #00695c;
+  text-align: center;
+  margin: 25px 0 15px;
+  font-size: 24px;
+}
+p {
+  margin-bottom: 1em;
+  font-size: 17px;
+  text-align: justify;
+}
+.cta-btn {
+  display: inline-block;
+  background:  #00695c;
+  color: #fff;
+  padding: 14px 28px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+  margin: 15px 0;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: pulse 2s infinite;
+}
+.cta-btn:hover {
+  transform: scale(1.07);
+  box-shadow: 0 8px 25px rgba(0, 200, 83, 0.5);
+}
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(0,200,83,0.6); }
+  70% { box-shadow: 0 0 0 20px rgba(0,200,83,0); }
+  100% { box-shadow: 0 0 0 0 rgba(0,200,83,0); }
+}
+ul { text-align: left; padding-left: 20px; font-size: 17px; }
+ul li { margin-bottom: 0.8em; }
+#abt {
+  object-fit: cover;
+  width: 100%;
+  max-width: 300px;
+  border-radius: 12px;
+  margin: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+  transition: transform 0.4s ease;
+}
+#abt:hover { transform: scale(1.05); }
+
+.faq-box {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  padding: 20px;
+  margin-top: 30px;
+}
+.faq-box h3 { color: #28a745; margin-bottom: 15px; }
+.faq-item { margin-bottom: 12px; }
+.faq-item .question {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 4px;
+  color: #2C3E50;
+  font-size: 15px;
+}
+
+#countdown {
+  font-size: 20px;
+  font-weight: bold;
+  color: #d32f2f;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.footer {
+  text-align: center;
+  background: rgba(3, 18, 14, 0.9);
+  color: #fff;
+  padding: 16px 12px; 
+  font-size: 13px;
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+@media (max-width: 768px) {
+  .footer { padding-bottom: 80px; }
+}
+
+/* Floating WhatsApp Button */
+#whatsapp-float {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  bottom: 90px;
+  right: 20px;
+  background: #25d366;
+  color: #fff;
+  border-radius: 50px;
+  text-align: center;
+  font-size: 32px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+  z-index: 100;
+  transition: transform 0.3s;
+}
+#whatsapp-float:hover { transform: scale(1.1); }
+
+.sticky-cta {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(135deg, #00c853, #b2ff59);
+  color: #fff;
+  text-align: center;
+  padding: 12px;
+  z-index: 999;
+  display: none;
+}
+.sticky-cta a {
+  background: #00695c;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 18px;
+  text-decoration: none;
+  transition: background 0.3s;
+  display: inline-block;
+}
+.sticky-cta a:hover { background: #004d40; }
+
+/* Shake Animation */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-5px); }
+  40% { transform: translateX(5px); }
+  60% { transform: translateX(-5px); }
+  80% { transform: translateX(5px); }
+}
+.shake {
+  animation: shake 0.6s;
+}
+
+@media (max-width: 768px) {
+  .sticky-cta { display: flex; justify-content: center; align-items: center; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="header" data-aos="fade-down">
+  LOSE WEIGHT AND BELLY FAT AT HOME IN 30 DAYS
+</div>
+
+<div class="container">
+
+  <p data-aos="fade-up">
+    Struggling to lose weight? Your clothes feel tight, you feel heavy, and the body shaming hurts?  
+    I was once in your shoes and I know exactly how it feels. But everything changed when I found a <b>30-day weight-loss plan</b> that fits in real life.  
+    <b>No gym required, No strict dieting, No harsh pills.</b> just affordable and simple meals anyone can follow.  
+    And In just 30 days, I lost a significant amount of weight without starving or stepping into a gym.
+  </p>
+
+  <h3 data-aos="zoom-in">Here is what I mean</h3>
+  <div style="display:flex; flex-wrap:wrap; justify-content:center;" data-aos="zoom-in">
+    <img id="abt" src="new/ofili.jpg" alt="Transformation 1">
+    <img id="abt" src="new/edith.jpg" alt="Transformation 2">
+  </div>
+
+  <p><b>Start your body transformation today.</b></p>
+  <a href="https://tinyurl.com/Only-Sehvah" class="cta-btn track-lead" data-aos="fade-up">DISCOVER HOW</a>
+
+  <p>Tired of hiding your body in big clothes? Take control and feel proud of your body today.</p>
+  <p><b>The journey to your body confidence starts here</b></p>
+  <a href="https://tinyurl.com/Only-Sehvah" class="cta-btn track-lead" data-aos="fade-up">GET INSTANT ACCESS</a>
+
+  <h3 data-aos="fade-right">Here's everything you will get:</h3>
+  <ul data-aos="fade-left">
+    <li>The Eat What You Love weight-loss system</li>
+    <li>The Anti-Grass Diet protocol</li>
+    <li>Budget-friendly weight-loss guide</li>
+    <li>The weight-loss support group</li>
+    <li>Weight Loss Maintenance Blueprint</li>
+    <li>Support Tea Recipe + The Ultimate Calorie Bible, etc.</li>
+  </ul>
+
+  <div class="faq-box" data-aos="fade-up">
+    <h3>Frequently Asked Questions</h3>
+    <div class="faq-item">
+      <span class="question">Do I need to go to the gym?</span>
+      <p>No! This plan works at home with no equipment or gym.</p>
+    </div>
+    <div class="faq-item">
+      <span class="question">Is it expensive?</span>
+      <p>Not at all the meals are affordable and easy to find locally.</p>
+    </div>
+    <div class="faq-item">
+      <span class="question">Can busy people follow this?</span>
+      <p>Yes! It’s designed for busy lifestyles and easy to stick to.</p>
+    </div>
+  </div>
+
+  <p><b>You are one decision away from the body and confidence you deserve. Make it today.</b></p>
+  <a href="https://tinyurl.com/Only-Sehvah" class="cta-btn track-lead" data-aos="fade-up">YES, I AM READY</a>
+
+  <div id="countdown" data-aos="fade-up"></div>
+
+</div>
+
+<div class="footer">
+  <p><b>Start today, your body won't wait.</b></p>
+  <p>&copy; 2025 Weight-loss. All rights reserved.</p>
+</div>
+
+<!-- Floating WhatsApp Button -->
+<a href="https://tinyurl.com/Only-Sehvah" class="track-lead" id="whatsapp-float" target="_blank">
+  💬
+</a>
+
+<!-- Sticky Bottom CTA (Mobile Only) -->
+<div class="sticky-cta">
+  <a id="rotating-cta" href="https://tinyurl.com/Only-Sehvah" class="track-lead">🔥 Start Here</a>
+</div>
+
+<script>
+  AOS.init({ duration: 1000, once: true });
+
+  // Countdown Timer
+  const countdownEl = document.getElementById('countdown');
+  let endDate = new Date();
+  endDate.setDate(endDate.getDate() + 1);
+
+  function updateCountdown() {
+    let now = new Date().getTime();
+    let distance = endDate - now;
+    if (distance < 0) {
+      countdownEl.innerHTML = "Offer expired!";
+      return;
+    }
+    let hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    let mins = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    let secs = Math.floor((distance % (1000 * 60)) / 1000);
+    countdownEl.innerHTML = "⏳ Offer ends in: " + hours + "h " + mins + "m " + secs + "s";
+  }
+  setInterval(updateCountdown, 1000);
+
+  // Track CTA button clicks
+  document.querySelectorAll('.track-lead').forEach(btn => {
+    btn.addEventListener('click', () => {
+      fbq('track', 'Lead');
+    });
+  });
+
+ 
+  let ctaIndex = 0;
+  const ctaEl = document.getElementById("rotating-cta");
+
+  setInterval(() => {
+    ctaIndex = (ctaIndex + 1) % ctaMessages.length;
+    ctaEl.textContent = ctaMessages[ctaIndex];
+    // Add shake animation
+    ctaEl.classList.add("shake");
+    setTimeout(() => ctaEl.classList.remove("shake"), 600);
+  }, 8000);
+</script>
+
+</body>
+</html>
